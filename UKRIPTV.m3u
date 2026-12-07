@@ -4,13 +4,13 @@ http://217.154.10.99:2020/channel/5e9e210f/index.m3u8?q=618051a4e8fb85be64d971b1
 #EXTINF:-1 tvg-id="ПЕРШИЙ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Pershyi_%282022%29.svg/1280px-Pershyi_%282022%29.svg.png" group-title="",ПЕРШИЙ
 http://57.128.196.118/10600/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="СУСПІЛЬНЕ КИЇВ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Suspilne_Kyiv_%282022%29.svg/1280px-Suspilne_Kyiv_%282022%29.svg.png" group-title="",СУСПІЛЬНЕ КИЇВ
-http://138.201.201.47//playlist.php?id=suspilne-kiiv
+http://57.128.196.118/10615/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="СУСПІЛЬНЕ СПОРТ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Suspilne_Sport_%282022%29.svg/1280px-Suspilne_Sport_%282022%29.svg.png" group-title="",СУСПІЛЬНЕ СПОРТ
 http://217.154.10.99:2020/channel/n79003e1d/index.m3u8?q=618051a4e8fb85be64d971b12222208c
 #EXTINF:-1 tvg-id="СУСПІЛЬНЕ КУЛЬТУРА" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Suspilne_Kultura_%282022%29.svg/1280px-Suspilne_Kultura_%282022%29.svg.png" group-title="",СУСПІЛЬНЕ КУЛЬТУРА
 http://57.128.196.118/20937/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="1+1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/1%2B1_logo.svg/1280px-1%2B1_logo.svg.png" group-title="",1+1
-http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
+http://93.113.203.191/iptv/KVYY3LCALLTXGT/987/index.m3u8
 #EXTINF:-1 tvg-id="2+2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/2%2B2_logo_2017.svg/1280px-2%2B2_logo_2017.svg.png" group-title="",2+2
 http://57.128.196.118/10616/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="CTB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/STB_logo.svg/960px-STB_logo.svg.png" group-title="",CTB
