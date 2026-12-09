@@ -14,11 +14,11 @@ https://uk.ukrainske.tv/1plus1-ukraina-hd/index.m3u8?token=eyJhbGciOiJIUzI1NiIsI
 #EXTINF:-1 tvg-id="2+2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/2%2B2_logo_2017.svg/1280px-2%2B2_logo_2017.svg.png" group-title="",2+2
 https://uk.ukrainske.tv/2plus2-hd/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTY4NTUwNDksImV4cCI6MTc5Njk0MTQ0OSwiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjE5ZDUwOTg3NTdmIn0.cSnVkeZYAi4rnxEhEQmiuZldFGXzF1rRcvdog71n6_I
 #EXTINF:-1 tvg-id="CTB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/STB_logo.svg/960px-STB_logo.svg.png" group-title="",CTB
-http://57.128.196.118/10612/index.m3u8?token=0C0BB8C458E3
+https://st2.wallantis.com/8090/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="HTH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/NTNUA_logo_%282013%29.svg/1280px-NTNUA_logo_%282013%29.svg.png" group-title="",HTH
 http://57.128.196.118/10618/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="ICTV2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ICTV_2_%282022%29.svg/960px-ICTV_2_%282022%29.svg.png" group-title="",ICTV2
-http://57.128.196.118/10607/index.m3u8?token=0C0BB8C458E3
+https://st2.wallantis.com/8077/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="NOVYKANAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Novyi_kanal.svg/1280px-Novyi_kanal.svg.png" group-title="",НОВИЙ КАНАЛ
 http://57.128.196.118/10608/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="K1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/K1_Logo_2014.svg/960px-K1_Logo_2014.svg.png" group-title="",K1
