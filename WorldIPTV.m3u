@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TVRAIN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tvrain.svg/960px-Tvrain.svg.png" group-title="",TVRAIN.TV
-http://93.113.203.191/iptv/KD6YT2WWZRCKHB/20083/index.m3u8
+http://93.113.203.191/iptv/D9FQVQDE6VFTNV7A6AAH97S3/20083/index.m3u8
 #EXTINF:-1 tvg-id="TVP1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Telewizja_Polska_-_TVP1_logo_2003.svg/1280px-Telewizja_Polska_-_TVP1_logo_2003.svg.png" group-title="",TVP1HD
 http://93.113.203.191/iptv/AVNFCNQBEC9VQU/7292/index.m3u8
 #EXTINF:-1 tvg-id="TVP1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Telewizja_Polska_-_TVP1_logo_2003.svg/1280px-Telewizja_Polska_-_TVP1_logo_2003.svg.png" group-title="",TVP1HD
