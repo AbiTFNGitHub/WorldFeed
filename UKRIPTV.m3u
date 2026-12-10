@@ -16,7 +16,7 @@ http://93.113.203.191/iptv/KVYY3LCALLTXGT/6378/index.m3u8
 #EXTINF:-1 tvg-id="CTB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/STB_logo.svg/960px-STB_logo.svg.png" group-title="",CTB
 https://st2.wallantis.com/8090/video.m3u8?token=vx6V5iQj3YA9PNot
 #EXTINF:-1 tvg-id="HTH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/NTNUA_logo_%282013%29.svg/1280px-NTNUA_logo_%282013%29.svg.png" group-title="",HTH
-http://57.128.196.118/10618/index.m3u8?token=0C0BB8C458E3
+https://st2.wallantis.com/8280/video.m3u8?token=vx6V5iQj3YA9PNot
 #EXTINF:-1 tvg-id="ICTV2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ICTV_2_%282022%29.svg/960px-ICTV_2_%282022%29.svg.png" group-title="",ICTV2
 https://st2.wallantis.com/8077/video.m3u8?token=vx6V5iQj3YA9PNot
 #EXTINF:-1 tvg-id="NOVYKANAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Novyi_kanal.svg/1280px-Novyi_kanal.svg.png" group-title="",НОВИЙ КАНАЛ
