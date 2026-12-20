@@ -10,15 +10,15 @@ http://217.154.10.99:2020/channel/n79003e1d/index.m3u8?q=618051a4e8fb85be64d971b
 #EXTINF:-1 tvg-id="СУСПІЛЬНЕ КУЛЬТУРА" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Suspilne_Kultura_%282022%29.svg/1280px-Suspilne_Kultura_%282022%29.svg.png" group-title="",СУСПІЛЬНЕ КУЛЬТУРА
 http://195.245.215.100/476/hls/7d6cd0c7b9b07175b951c0f5686affe3/117/stream.m3u8
 #EXTINF:-1 tvg-id="1+1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/1%2B1_logo.svg/1280px-1%2B1_logo.svg.png" group-title="",1+1
-https://st2.wallantis.com/8482/video.m3u8?token=vx6V5iQj3YA9PNot
+http://194.213.121.1:4321/udp/228.0.0.212:1234
 #EXTINF:-1 tvg-id="2+2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/2%2B2_logo_2017.svg/1280px-2%2B2_logo_2017.svg.png" group-title="",2+2
-http://87.98.157.77/stream/XGLMFQG2RN/173.m3u8
+http://194.213.121.1:4321/udp/228.0.3.216:1234
 #EXTINF:-1 tvg-id="CTB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/STB_logo.svg/960px-STB_logo.svg.png" group-title="",CTB
-https://st2.wallantis.com/8090/video.m3u8?token=vx6V5iQj3YA9PNot
+http://194.213.121.1:4321/udp/228.0.3.217:1234
 #EXTINF:-1 tvg-id="HTH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/NTNUA_logo_%282013%29.svg/1280px-NTNUA_logo_%282013%29.svg.png" group-title="",HTH
-https://st2.wallantis.com/8280/video.m3u8?token=vx6V5iQj3YA9PNot
+http://194.213.121.1:4321/udp/228.0.3.225:1234
 #EXTINF:-1 tvg-id="ICTV2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ICTV_2_%282022%29.svg/960px-ICTV_2_%282022%29.svg.png" group-title="",ICTV2
-https://st2.wallantis.com/8077/video.m3u8?token=vx6V5iQj3YA9PNot
+http://194.213.121.1:4321/udp/228.0.3.225:1234
 #EXTINF:-1 tvg-id="NOVYKANAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Novyi_kanal.svg/1280px-Novyi_kanal.svg.png" group-title="",НОВИЙ КАНАЛ
 https://st2.wallantis.com/8130/video.m3u8?token=vx6V5iQj3YA9PNot
 #EXTINF:-1 tvg-id="K1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/K1_Logo_2014.svg/960px-K1_Logo_2014.svg.png" group-title="",K1
@@ -30,7 +30,7 @@ http://195.245.215.100/476/hls/7d6cd0c7b9b07175b951c0f5686affe3/4885/stream.m3u8
 #EXTINF:-1 tvg-id="24KANAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/24_Kanal_logo.svg/1280px-24_Kanal_logo.svg.png" group-title="",24KANAL
 http://194.44.175.62/news24/livenews.m3u8
 #EXTINF:-1 tvg-id="KYIV24NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Kyiv_TV_%282023%29.svg/1280px-Kyiv_TV_%282023%29.svg.png" group-title="",KYIV24NEWS
-http://195.245.215.100/476/hls/7d6cd0c7b9b07175b951c0f5686affe3/115/stream.m3u8
+https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8
 #EXTINF:-1 tvg-id="24NEWS" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Logo_5_Channel.svg/960px-Logo_5_Channel.svg.png" group-title="",5КАНАЛ
 http://195.245.215.100/476/hls/7d6cd0c7b9b07175b951c0f5686affe3/55/stream.m3u8
 #EXTINF:-1 tvg-id="24NEWS" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Pryamiy_2020.svg/1280px-Pryamiy_2020.svg.png" group-title="",ПРЯМИЙ
@@ -40,10 +40,10 @@ http://195.245.215.100/476/hls/7d6cd0c7b9b07175b951c0f5686affe3/3968/stream.m3u8
 #EXTINF:-1 tvg-id="МТМЗапоріжжя" tvg-logo="https://storage.googleapis.com/svoi-upload/442/360076/72e18bfa-9ed1-4419-8502-b364be43545d.png" group-title="",МТМ Запоріжжя
 http://91.214.31.214/hls/live.m3u8
 #EXTINF:-1 tvg-id="TET" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/TET_logo.svg/1280px-TET_logo.svg.png" group-title="",TET
-http://87.98.157.77/stream/XGLMFQG2RN/338.m3u8
+http://194.213.121.1:4321/udp/228.0.3.222:1234
 #EXTINF:-1 tvg-id="TVAЧернівці" tvg-logo="https://tva.ua/wp-content/uploads/2022/03/tva_logo_03.jpg" group-title="",TVA Чернівці
 http://213.133.172.195/tva.ua_live/livestream/chunklist_.m3u8
-#EXTINF:-1 tvg-id="DniproTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE_TV.png" group-title="",DNIPROTV
+#EXTINF:-1 tvg-id="DniproTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE_TV.png" group-title="",DniproTV
 http://194.150.107.21:1935/out/dtv/playlist.m3u8
 #EXTINF:-1 tvg-id="1TVODUA" tvg-logo="https://legeartisvocal.com.ua/wp-content/uploads/2016/01/1tv.jpg" group-title="",ПЕРШИЙ МІСЬКИЙ ОДЕСА
 http://91.194.79.46:8081/stream1/channel1/playlist.m3u8
@@ -59,3 +59,5 @@ http://91.226.35.134:8081/PK
 http://109.108.92.65:8081/itvrv/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="1TVODUA" tvg-logo="" group-title="",ORBITA
 http://93.171.188.89/hls/orbita.m3u8
+#EXTINF:-1 tvg-id="1TVODUA" tvg-logo="" group-title="",Rivne1
+https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
